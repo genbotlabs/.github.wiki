@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+깃허브 사용 규칙 등을 공유합시다!
