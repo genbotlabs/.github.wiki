@@ -1,5 +1,6 @@
 GitHub 사용 규칙 공유하기
 
+- 커밋 규칙
 - 브랜치 규칙
   - [깃허브 브랜치 규칙](https://github.com/voicebot-chatbot/.github/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
   - [브랜치 PR 규칙](https://github.com/voicebot-chatbot/.github/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-PR-%EA%B7%9C%EC%B9%99)
