@@ -24,3 +24,5 @@
   - 체크리스트의 사항이 만족되면 체크하기
 
 <br/><br/>
+
+### 3. create pull request하기
